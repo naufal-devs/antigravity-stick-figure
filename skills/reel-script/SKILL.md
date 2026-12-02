@@ -35,4 +35,4 @@ Read [references/hooks-and-arcs.md](./references/hooks-and-arcs.md) for viral ho
 7. **YouTube Shorts / Reels Packaging.** Provide:
    - **1 Main Title + 2 Alternatives** (at least 4 words + fitting emoji at the end).
    - **Short Caption / Description** (1–2 sentences) + **5–7 relevant hashtags**.
-8. **Hand-Off Option.** Ask the user for approval/edits, and offer to either save `script.json` or immediately animate it with `/stick-figure` (saved into `reels/<slug>/`).
+8. **Hand-Off Option.** Ask the user for approval/edits, and offer to either save `script.json` or immediately animate it with `/stick-figure` (saved into `reels/stick-figure/<slug>/`).

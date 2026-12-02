@@ -46,11 +46,11 @@ If `kitpath.txt` or `.venv\Scripts\python.exe` is missing, instruct the user to 
 On Windows, **always run `& "$ENGINE\make.bat" "<reel>" ...`** (never bare `bash`, which may invoke WSL instead of Git Bash).
 
 ## Output Folder Convention
-Always create new reel projects inside `reels/<slug>/` in the active workspace (e.g., `reels/qris-explainer/qris-explainer.mp4`).
+Always create new reel projects inside `reels/stick-figure/<slug>/` in the active workspace (e.g., `reels/stick-figure/qris-explainer/qris-explainer.mp4`).
 
 ## Production Workflow
 1. **Script & Facts.** Draft (or load from `/reel-script`) a concise 35–90 s script (`script.json`, one sentence per entry). Verify every factual claim with web search. Present the narration cleanly inside a copy-friendly ` ```text ` code block (no `Adegan 1:` or `[tag]` clutter inside the copy block) along with the YouTube Shorts/Reels title and ask for user approval before rendering.
-2. **Project Folder.** Copy `$ENGINE\template` to `reels\<slug>`, empty `audio/`, and write `script.json` (and optional `captions.json`).
+2. **Project Folder.** Copy `$ENGINE\template` to `reels\stick-figure\<slug>`, empty `audio/`, and write `script.json` (and optional `captions.json`).
 3. **Voiceover & Word Timings.** Choose based on language:
    - **Indonesian / Multi-language (Free, Fast — Recommended):**
      `& $PY "$ENGINE\tools\tts_edge.py" "id-ID-ArdiNeural" "+6%"`
@@ -58,11 +58,11 @@ Always create new reel projects inside `reels/<slug>/` in the active workspace (
    - **Offline English (if installed with Full mode):**
      `& $PY "$ENGINE\tools\tts_kokoro.py"` → copy `audio/vo_kokoro.wav` to `audio/vo.wav` → `& $PY "$ENGINE\tools\align.py" audio/vo.wav`.
    - **ElevenLabs (Optional — Safe Local Key):**
-     Never ask the user to paste `ELEVENLABS_API_KEY` into chat! Tell them to put `ELEVENLABS_API_KEY=...` in `.env` (next to `INSTAL.bat`, in `%USERPROFILE%\.gemini\config\skills\stick-figure\.env`, or in `reels\<slug>\.env`) or run `setx ELEVENLABS_API_KEY "..."` in PowerShell, then run `& $PY "$ENGINE\tools\tts_elevenlabs.py" audio/vo_el.mp3` → convert to `audio/vo.wav` → align.
+     Never ask the user to paste `ELEVENLABS_API_KEY` into chat! Tell them to put `ELEVENLABS_API_KEY=...` in `.env` (next to `INSTAL.bat`, in `%USERPROFILE%\.gemini\config\skills\stick-figure\.env`, or in `reels\stick-figure\<slug>\.env`) or run `setx ELEVENLABS_API_KEY "..."` in PowerShell, then run `& $PY "$ENGINE\tools\tts_elevenlabs.py" audio/vo_el.mp3` → convert to `audio/vo.wav` → align.
 4. **Custom World & Shots.** Read `audio/lines.json` and `audio/words_new.json`, pick a cohesive editorial palette from [references/palettes.md](./references/palettes.md), use the built-in `web/editorial.js` kit (`roomBG`, `boardBG`, `bigPhone`, `pillHeader`, `signLabel`) plus any custom props in `web/env_custom.js` (list it in `web/index.html`), and write `web/shots.js` (10–14 lively setups, frame-1 action, strict 9:16 safe zones, Z-sorted characters, no em dashes on screen).
-5. **Combined Storyboard Gate (Mandatory!).** From `reels\<slug>`:
+5. **Combined Storyboard Gate (Mandatory!).** From `reels\stick-figure\<slug>`:
    - Render 1 representative still per shot: `node "$ENGINE\tools\render.js" stills 1.5,5.0,12.0,...`
    - Stitch them into a single overview sheet: `& $PY "$ENGINE\tools\storyboard.py"` → writes **`stills/storyboard.png`**!
    - Visually inspect `stills/storyboard.png` (and any busy individual stills). Fix any overlaps, clipped labels, cap/eye collisions, or caption-band intrusions BEFORE rendering the full video.
 6. **Music & Cartoon SFX.** Edit `audio.py` with timed `whoosh`, `pop`, `beep`, `thud`, `ding`, and a light ducked plucked/glockenspiel underscore. Run `& $PY audio.py`.
-7. **Full Render & Handover.** Run `& "$ENGINE\make.bat" "reels\<slug>" keep` (uses `WORKERS=2` by default for stability on Windows laptops; pass `WORKERS=4` on high-core PCs). Verify the output MP4 with `ffprobe` and hand over `reels/<slug>/<slug>.mp4`.
+7. **Full Render & Handover.** Run `& "$ENGINE\make.bat" "reels\stick-figure\<slug>" keep` (uses `WORKERS=2` by default for stability on Windows laptops; pass `WORKERS=4` on high-core PCs). Verify the output MP4 with `ffprobe` and hand over `reels/stick-figure/<slug>/<slug>.mp4`.
