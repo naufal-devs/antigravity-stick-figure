@@ -30,8 +30,9 @@ Read [references/hooks-and-arcs.md](./references/hooks-and-arcs.md) for viral ho
    - **Beat 4 — Visual Mechanism (2–4 steps):** Explain how it actually works using vivid physical analogies (couriers, vaults, bridges, sorting hubs, trucks).
    - **Beat 5 — Surprising Twist / Bonus Fact:** One memorable hidden detail.
    - **Beat 6 — Clean Payoff:** Answer the opening hook in one crisp punchline.
-5. **Visual Storyboard Beat Sheet.** Map each beat to concrete cartoon scenes, suggested color palette mood (e.g., Cozy Cafe Cream, Clean Fintech Studio, Sunny Science Sky), character expressions, and SFX moments so `/stick-figure` can animate it directly.
-6. **YouTube Shorts / Reels Packaging.** Provide:
+5. **Clean Copyable Voiceover Block.** Always present the approved spoken narration cleanly inside a ` ```text ... ``` ` code block (plain flowing sentences ONLY — zero `Adegan 1:`, `Hook:`, or `[expression tags]` inside the block!) so the user can copy-paste it in one click into Edge-TTS, Google AI Studio, or ElevenLabs. Put brief tone/delivery notes *outside* the code block.
+6. **Visual Storyboard Beat Sheet.** Map each beat to concrete cartoon scenes, suggested color palette mood (e.g., Cozy Striped Home, Clean Editorial Cobalt, Deep Midnight Spotlight), character expressions, and SFX moments so `/stick-figure` can animate it directly.
+7. **YouTube Shorts / Reels Packaging.** Provide:
    - **1 Main Title + 2 Alternatives** (at least 4 words + fitting emoji at the end).
    - **Short Caption / Description** (1–2 sentences) + **5–7 relevant hashtags**.
-7. **Hand-Off Option.** Ask the user for approval/edits, and offer to either save `script.json` or immediately animate it with `/stick-figure` (saved into `reels/<slug>/`).
+8. **Hand-Off Option.** Ask the user for approval/edits, and offer to either save `script.json` or immediately animate it with `/stick-figure` (saved into `reels/<slug>/`).
