@@ -1,0 +1,18 @@
+# Local installer outputs & runtime environments (do NOT push to GitHub)
+kit/node_modules/
+kit/.venv/
+kit/models/
+kit/vendor/
+_tes/
+install-log.txt
+skills/stick-figure/engine/kitpath.txt
+
+# Generated reel outputs
+reels/
+
+# Python / OS / Editor junk
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env

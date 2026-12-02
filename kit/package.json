@@ -1,0 +1,10 @@
+{
+  "name": "antigravity-stick-figure-kit",
+  "private": true,
+  "description": "Node render dependencies (Playwright + Chromium) for Antigravity Stick-Figure Creator Suite by naufal-devs. Installed automatically by INSTAL.bat.",
+  "dependencies": {
+    "@fontsource/montserrat": "5.1.0",
+    "playwright": "1.49.1",
+    "three": "0.169.0"
+  }
+}
