@@ -1,52 +1,48 @@
 # Editorial-Cartoon Color Palettes (`/stick-figure`)
-> **Antigravity Edition** by [naufal-devs](https://github.com/naufal-devs)
+> **Antigravity Editorial Edition** by [naufal-devs](https://github.com/naufal-devs)
 
-Choose **one cohesive palette per scene** (or shift smoothly across story acts) instead of picking raw default colors. Always follow the **60–30–10 rule**:
-- **60% Background & Sky/Walls:** Soft, low-glare tones that let characters pop.
-- **30% Midground & Stage Props:** Saturated warm/cool cartoon structures with cel shading (`shadeShape`).
-- **10% Focal Accent & Impact:** High-contrast highlight for the main prop, arrow, burst, or stamp.
+Choose **one cohesive, calm palette per scene** (no harsh neon-on-black or noisy wireframe grids!). Follow the **60–30–10 rule**:
+- **60% Calm Background:** Warm striped cream wall, clean cobalt/navy bokeh, or soft sunlit sky.
+- **30% Grounded Stage & Props:** Warm wood planks, crisp white cards/phones (`#ffffff`), cel-shaded solid clothing.
+- **10% Punchy Focal Accent:** Alert coral red (`#ff3b3b`), fresh emerald (`#3fbf7f`), or honey amber (`#ffc83a`).
 
 ## Ink & Shading Standards
-- **Primary Ink Outline:** `#231f28` (warm deep charcoal — softer and more elegant than pure `#000000`).
-- **Stickman Head:** `#f8f4ec` with cel-shade `#dfd7ca`.
-- **Contact Shadows:** `rgba(35, 22, 34, 0.20)` soft ellipse under feet and props.
-- **Avoid:** Pure `#000000` backgrounds, clashing neon-on-black corporate slides, or >4 competing bright hues in one frame.
+- **Primary Ink Outline:** `#221c22` (warm deep charcoal — softer and cleaner than pure `#000000`).
+- **Stickman Head:** `#f6f2ea` with cel-shade `#dcd5ca`.
+- **Contact Shadows:** `rgba(40, 20, 30, 0.22)` soft ellipse under feet and props.
+- **Typography Style:** Calm white pill headers (`#ffffff` + `#221c22` text, sentence-case) instead of shouting neon boxes.
 
 ---
 
-## 6 Curated Presets
+## 6 Studio-Proven Presets
 
-### 1. Cozy Cafe & Everyday Life (Warm, Relatable Hooks)
-- **Wall / Sky:** `#fff4dc` → `#f6ddb5`
-- **Wood / Stage:** `#c88246` (top), `#9c5c2e` (front)
-- **Hero Accents:** `#e04338` (coral red), `#2f8f5b` (leaf green), `#f2b632` (honey gold)
-- **Best for:** Daily life hooks, warung/cafe, money, habits, human stories.
+### 1. Cozy Striped Home / Indoor (`roomBG` Default)
+- **Wall:** `#ffd8a8` with vertical `rgba(255,255,255,0.18)` stripes
+- **Wood Floor:** `#c98f5a` with perspective plank lines `rgba(90,50,20,0.25)`
+- **Character Solids:** Orange `#ff8a3a`, Sage `#3f8f6a`, Rose `#c25a8a`
+- **Best for:** Relatable everyday hooks, family scenes, library/office analogies, warm finales.
 
-### 2. Sunny Storybook Science (Bright, Curious, Viral Explainer)
-- **Sky:** `#46aef2` → `#d8f3ff`
-- **Midground / Hills:** `#62c26e` / `#4da65a`
-- **Hero Accents:** `#ffd23a` (sun yellow), `#ff6842` (tangerine), `#2f63c9` (cobalt)
-- **Best for:** Nature, physics, animals, "What if...?" hooks, payoffs/finales.
+### 2. Clean Editorial Cobalt (`boardBG` Default)
+- **Backdrop:** `#2f6fd6` (or ocean `#2374b5`) with 26 soft translucent bokeh circles (`rgba(255,255,255,0.08)`)
+- **Cards / Pills:** Crisp `#ffffff` with `#221c22` outline
+- **Accents:** Alert Red `#ff3b3b`, Honey Yellow `#ffd23a`, Success Green `#3fbf7f`
+- **Best for:** Numbered lists (`1`, `2`, `3`), giant stopwatch/icon shots, step-by-step myth-busting.
 
-### 3. Clean Fintech & Tech Studio (Modern, Crisp, Never Dark/Dull)
-- **Backdrop:** `#2c78d4` → `#cbeaff` (subtle white grid `rgba(255,255,255,0.26)`)
-- **Cards / UI Surfaces:** `#ffffff` with `#231f28` outline
-- **Hero Accents:** `#24c26b` (success emerald), `#ffd23a` (data packet gold), `#ff5940` (alert red)
-- **Best for:** Apps, QRIS, banking, internet, AI, software architecture.
+### 3. Deep Midnight Tech & Spotlight (Calm, NOT Neon)
+- **Backdrop:** `#12234d` → `#1b356e` with subtle tiny floating dust motes (`rgba(255,255,255,0.12)`)
+- **Card / Badge:** Crisp `#ffffff` card with terracotta/coral header (`#d94e2a`) or golden padlocks (`#ffc83a`)
+- **Best for:** Behind-the-scenes digital data (`QR = identitas toko`, encryption packets, night security guard with warm flashlight beam `#ffe9a0`).
 
-### 4. Soft Editorial Myth-Buster (Warm Contrast for Misconceptions)
-- **Backdrop:** `#ffe7b3` → `#fff7e6` (or `#ffd8cc` → `#fff4f0`)
-- **Hero Accents:** `#e53935` (big X / myth alert), `#2b3b55` (slate), `#f2b52a` (amber)
-- **Best for:** "Most people think..." / misconception shots before the twist.
+### 4. Warung & Local Street (Warm Indonesian Everyday)
+- **Wall:** `#f4e7c8` with red-white awning stripes (`#d94235` / `#f5f5f5`)
+- **Wooden Counter:** `#b8733a` top, `#8c5024` front
+- **Accents:** Bright QRIS red `#d94235`, colorful shelf jars (`#ff7038`, `#ffd23a`, `#3fbf7f`, `#3a7bff`)
+- **Best for:** Warung/cafe hooks, QRIS, retail, daily life stories.
 
-### 5. Pastel Dusk Backstage (Behind-the-Scenes / Mechanism)
-- **Backdrop:** `#4a58a8` → `#c8d7ff`
-- **Stage / Road:** `#465269` with `#ffd23a` lane markers
-- **Hero Accents:** `#24a862`, `#e0392f`, `#ffffff`
-- **Best for:** Hidden infrastructure, backstage processes, night/underground mechanisms.
+### 5. Sunny Storybook Outdoors
+- **Sky:** `#46aef2` → `#d8f3ff` (`drawSky` + `drawSun` + `drawCloud`)
+- **Hills / Meadow:** `#62c26e` / `#4da65a`
+- **Best for:** Science, nature, animals, triumphant open-sky payoffs.
 
-### 6. Mint Lab & Discovery (Fresh Educational Clarity)
-- **Backdrop:** `#25a86b` → `#d9ffea`
-- **Cards / Props:** `#ffffff` + `#ffe14d` highlights
-- **Hero Accents:** `#1c63c9`, `#ff7a3d`, `#1b8a4c`
-- **Best for:** Verification reveals, biology, health, breakthroughs, "Aha!" moments.
+### 6. Soft Alert / Tension Shift
+- **Technique:** Start with `roomBG` or `boardBG`, then blend a subtle screen tint (`tint(ctx, '#ff2a2a', 0.25)`) or switch `roomBG(..., { night: 1, wall: '#e0b98c' })` when tension spikes!
